@@ -1,0 +1,152 @@
+body {
+    background-color: lightgrey ;
+    padding: 30px;
+}
+h1 {
+    color: darkblue ; 
+    font-size: 40px ;
+    text-align : center;
+    margin-bottom :0px ;
+    font-family:georgia ,serif ;
+}
+h2 {
+    color : darkgreen ;
+    text-align :center;
+    font-size : 30px ;
+    margin-bottom : 40px ;
+}
+.contact-box {
+    color :gray ;
+    text-align : left;
+    font-size : 20px ; 
+    border : 1px solid black;
+    border-radius :  5px ;
+    box-shadow : 0 2px 8px 18px rgba(0, 0, 0, 0.1);
+
+}
+.cv-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    
+}
+.cv-section {
+    margin-top: 40px;
+}
+.cv-section h3 {
+    color: darkblue;
+    border-bottom: 2px solid darkblue;
+    padding-bottom: 5px;
+}
+.cv-section p {
+    color : #333;
+    font-size: 25px;
+    line-height: 1.6;
+}
+.section h3 {
+    color   : darkblue;
+    margin-top: 40px;
+    margin-bottom: 5px ;
+}
+.section h4  {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-top: 20px;
+    margin-bottom: 5px ;
+}
+.section p {
+    color : #333;
+    margin-top : 1px ;
+    margin-bottom : 1px ;
+}
+.bac p {
+    color : #333;
+    margin-top : 1px ;
+    margin-bottom : 1px ;
+}
+.bac h4  {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-top: 20px;
+    margin-bottom: 5px ;
+}
+
+.skills h3 {
+    color   : darkblue;
+    margin-top: 40px;
+    margin-bottom: 5px ;
+}
+.skills ul {
+    
+    line-height: 1.8;
+}
+.languages h3 {
+    color : darkblue ;
+    margin-top:10px;
+    margin-bottom : 5px;
+
+}
+.languages ul { 
+    line-height: 1.8;
+}
+.project {
+    margin-bottom : 25px ;
+    padding : 15px;
+    border-left  : 4px solid darkblue ; 
+    background-color : #f8f8f8;
+}
+.project h3 {
+    color : darkblue ;
+    margin-top : 0 ; 
+}
+.section  ul { 
+    display : flex ;
+    justify-content : space-between ; 
+    align-items : center; 
+}
+.section p {
+    font-size : 16px ; 
+    color : rgb(37, 34, 34) ;
+    font-style : italic ;
+    line-height : 1.6 ; 
+    margin-top : 0; 
+}
+.project { 
+    padding : 20px ; 
+    margin-bottom : 20px; 
+    background-color :   white; 
+    border-radius : 10px ; 
+    transition  : 0.3s ; 
+}
+.project h3 {
+    color : #1e3a8a ; 
+    font-size : 20px ; 
+    margin-top : 0 ; 
+    margin-bottom : 10px ; 
+}
+.prject:hover {
+    transform: translateY(-5px) ; 
+    box-shadow : 0 100px 200px rgba(0,0,0,0.12); 
+}
+.project-link {
+    display : inline-block ;
+    margin-top : 10px ; 
+    padding : 8px 15px ; 
+    background-color : #cbccc2 ; 
+    color : white ; 
+    text-decoration : none ; 
+    border-radius : 5px ; 
+    transition : 0.40s ; 
+}
+.project-link:hover { 
+    background-color : rgb(26, 215, 17)
+}
+project:hover h3 { 
+    letter-spacing : 0.5px ;
+    transform : translateY( -5px) ; 
+
+    box-shadow :0 8px 20px rgba(0,0,0,0.12);
+}
